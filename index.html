@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toxic Legacy: New York's Superfund Sites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+ 
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HERO: nav, audio, title -->
+  <header class="hero">
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="toxic_legacy.html">Toxic Legacy: The Human Impact</a>
+        <ul>
+          <li><a href="#map">Interactive Maps</a></li>
+          <li><a href="toxic_legacy.html">Human Impact</a></li>
+          <li><a href="#chemicals">Chemicals</a></li>
+          <li><a href="#methods">Methods</a></li>
+        </ul>
+      </nav>
+
+      <figure class="audio-card">
+        <figcaption>
+          <span class="audio-label">Audio</span>
+        </figcaption>
+        <audio id="intro" src="audio/remember_kids.m4a" controls preload="none"></audio>
+      </figure>
+
+      <div class="hero-body">
+        <h1>What lies beneath <em>New York</em></h1>
+        <p class="dek"> A Superfund site is an area that has been heavily contaminated with hazardous waste and needs urgent remediation in order to minimize harm to the surrounding community. </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAPS: full screen width, outside any .wrap -->
+  <main>
+    <section class="maps" id="map">
+      <iframe title="Superfund Sites on the National Priorities List" aria-label="Symbol map" id="datawrapper-chart-eqiAB" src="https://datawrapper.dwcdn.net/eqiAB/2/" scrolling="no" frameborder="0" height="466" data-external="1"></iframe>
+
+      <iframe title="NYS Superfund Sites" aria-label="Symbol map" id="datawrapper-chart-xCUo9" src="https://datawrapper.dwcdn.net/xCUo9/2/" scrolling="no" frameborder="0" height="544" data-external="1"></iframe>
+
+      <iframe title="Superfund Sites in New York City" aria-label="Symbol map" id="datawrapper-chart-u2ZIv" src="https://datawrapper.dwcdn.net/u2ZIv/4/" scrolling="no" frameborder="0" height="702" data-external="1"></iframe>
+
+      <!-- One copy of the Datawrapper resize script handles all three maps -->
+      <script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+    </section>
+
+    <!-- BACKGROUND -->
+    <section class="block wrap" id="about">
+      <h2 class="title">Understanding Superfund</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>The Federal Program</h3>
+          <p>Congress created the Superfund program in 1980 under the Comprehensive Environmental Response, Compensation, and Liability Act (CERCLA). The EPA places some of the highest-risk locations on the National Priorities List (NPL), a subset of Superfund sites with the most potential to become extremely dangerous and thus requiring prioritization. The NPL is built using the Hazard Ranking System (HRS), which assigns each site a score based on its potential to cause harm.</p>
+        </article>
+
+        <article class="card">
+          <h3>The State Program</h3>
+          <p>New York also runs its own State Superfund program, administered by the Department of Environmental Conservation. NYS has its own classifications for sites containing hazardous waste.</p>
+          <p><em>Class 1 Site:</em> Causing, or presenting an imminent danger of causing, irreversible or irreparable damage to the public health or the environment. Immediate action is required.</p>
+          <p><em>Class 2 Site:</em> Significant threat to the public health or environment. Action required.</p>
+          <p><em>Class 3 Site:</em> Does not present a significant threat to the environment or public health. Action may be deferred.</p>
+          <p><em>Class 4 Site:</em> Site properly closed. Requires continued management.</p>
+          <p><em>Class 5 Site:</em> Site properly closed. Does not require continued management.</p>
+        </article>
+
+        <article class="card">
+          <h3>Who Pays?</h3>
+          <p>On paper, the responsible party is supposed to pay for the cleanup costs. In practice, however, public funds are often used to cover a significant portion of the expenses.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHEMICALS -->
+    <section class="block wrap" id="chemicals">
+      <h2 class="title">Common Chemicals Found at Superfund Sites Across the U.S.</h2>
+      <p class="intro">Health risk depends on the dose, duration and route of exposure.</p>
+      <div class="chem-grid">
+        <article class="chem">
+          <span class="symbol">TCE</span>
+          <h3>Trichloroethylene</h3>
+          <p class="from">Metal degreasing solvent</p>
+          <p class="effect">Causes cancer in humans, including kidney cancer. Linked to fetal heart defects and nervous and immune system harm.</p>
+        </article>
+        <article class="chem">
+          <span class="symbol">PCE</span>
+          <h3>Tetrachloroethylene</h3>
+          <p class="from">Dry cleaning and degreasing</p>
+          <p class="effect">Can affect memory, mood and vision. Considered a likely cause of cancer.</p>
+        </article>
+        <article class="chem">
+          <span class="symbol">VC</span>
+          <h3>Vinyl chloride</h3>
+          <p class="from">PVC production; breakdown of TCE and PCE</p>
+          <p class="effect">Causes liver cancer.</p>
+        </article>
+        <article class="chem">
+          <span class="symbol">Pb</span>
+          <h3>Lead</h3>
+          <p class="from">Smelting, batteries, paint</p>
+          <p class="effect">Damages children's developing brains, with no known safe blood level. Harms kidneys and raises blood pressure in adults.</p>
+        </article>
+        <article class="chem">
+          <span class="symbol">As</span>
+          <h3>Arsenic</h3>
+          <p class="from">Natural deposits, pesticides, wood treatment</p>
+          <p class="effect">Causes skin, lung and bladder cancer. Long-term exposure also changes the skin.</p>
+        </article>
+        <article class="chem">
+          <span class="symbol">PCBs</span>
+          <h3>Polychlorinated biphenyls</h3>
+          <p class="from">Electrical transformers and capacitors</p>
+          <p class="effect">Cause cancer and can harm the immune system, skin and child development. They persist and build up in fish.</p>
+        </article>
+        <article class="chem">
+          <span class="symbol">PAHs</span>
+          <h3>Polycyclic aromatic hydrocarbons</h3>
+          <p class="from">Coal tar and incomplete burning</p>
+          <p class="effect">Several, including benzo[a]pyrene, can cause cancer.</p>
+        </article>
+        <article class="chem">
+          <span class="symbol">Hg</span>
+          <h3>Mercury</h3>
+          <p class="from">Industrial processes and waste</p>
+          <p class="effect">Harms the nervous system and kidneys. Methylmercury in fish is especially risky during pregnancy.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- METHODS (placeholder: replace with your own text) -->
+    <section class="block wrap prose" id="methods">
+      <h2 class="title">Methods</h2>
+      <p>Describe your data sources and how you built the maps here.</p>
+    </section>
+  </main>
+
+  <!-- FOOTER (placeholder: replace with your own text) -->
+  <footer>
+    <div class="wrap">
+      <span>Toxic Legacy: The Human Impact</span>
+      <span>Your name · 2026</span>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+ 
